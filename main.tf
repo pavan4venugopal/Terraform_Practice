@@ -2,33 +2,33 @@ provider "aws" {
   region = "us-east-1"
 }
 
-resource "aws_instance" "fight_club" {
+resource "aws_instance" "Hercules" {
   ami           = "ami-000d209a4fc9822c4"
   instance_type = "t3.micro"
 
-  tags = {
-    Name = "HelloWorld"
+  tags = {    Name = "Hercules"
   }
 }
-resource "aws_s3_bucket" "example" {
-  bucket = "example"
+
+resource "aws_s3_bucket" "tylerKnowsIt6777" {
+  bucket = "tylerknowsit6777"
 }
 
-resource "aws_vpc" "main" {
+
+resource "aws_vpc" "Casino" {
   cidr_block       = "10.0.0.0/16"
   instance_tenancy = "default"
 
-  tags = {
-    Name = "main"
+  tags = { Name = "Casino"
   }
 }
 
-resource "aws_security_group" "allow_tls" {
-  name        = "allow_tls"
-  description = "Allow TLS inbound traffic and all outbound traffic"
-  vpc_id      = aws_vpc.main.id
+resource "aws_security_group" "heidi" {
+  name        = "heidi"
+  description = "Allow TL inbound traffic and all outbound traffic"
+  vpc_id      = aws_vpc.Casino.id
 
   tags = {
-    Name = "allow_tls"
+    Name = "heidi"
   }
 }
